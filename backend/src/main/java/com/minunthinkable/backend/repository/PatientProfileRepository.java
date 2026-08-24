@@ -1,0 +1,13 @@
+package com.minunthinkable.backend.repository;
+
+import java.util.Optional;
+import java.util.UUID;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.minunthinkable.backend.entity.PatientProfile;
+
+public interface PatientProfileRepository extends JpaRepository<PatientProfile, UUID> {
+
+    Optional<PatientProfile> findByUserId(UUID userId);
+}
